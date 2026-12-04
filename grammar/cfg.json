@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "kasus": "Kasus 5 — Validasi PP (Bahasa Bali)",
+    "kelompok": "Kelompok 4",
+    "start_symbol": "K",
+    "pola": [
+      "S-P",
+      "S-P-Ket"
+    ],
+    "catatan_desain": "CFG gabungan dari tugas individu empat anggota yang menulis aturan (Raditya, Alia, Adit, Tryas). Excel Visvani tidak berisi CFG; beberapa aturan (NumP, Conj, Adv Adv, nomina lokatif tambahan) diambil dari pola kalimatnya di workbook kurasi. Notasi diseragamkan ke bahan ajar. Tidak ada produksi epsilon.",
+    "epsilon": false
+  },
+  "start_symbol": "K",
+  "nonterminals_fungsi": [
+    "K",
+    "S",
+    "P",
+    "Ket"
+  ],
+  "nonterminals_frasa": [
+    "NP",
+    "PP",
+    "AdvP",
+    "NumP"
+  ],
+  "preterminals": [
+    "Noun",
+    "PropNoun",
+    "Pronoun",
+    "Det",
+    "Dem",
+    "Prep",
+    "Adj",
+    "Adv",
+    "Adv_Asp",
+    "Noun_Lok",
+    "Noun_Wkt",
+    "Num",
+    "Conj",
+    "Verb"
+  ],
+  "technical_categories": {
+    "AdvP": "Frasa adverbial, terutama keterangan waktu, yang mengisi fungsi Ket. Dipakai di sketsa CFG bahan ajar (Ket → PP | AdvP). Terbentuk dari Adv, Adv+Adv, atau Adv+Noun_Wkt.",
+    "Adv_Asp": "Adverbia aspek atau negasi yang mendahului PP predikat (suba 'sudah', enu 'masih', tusing 'tidak'). Bukan pengisi Ket. Diusulkan Raditya.",
+    "Noun_Lok": "Nomina lokatif yang berdiri di antara Prep dan NP (duur, beten, samping, sisin, sisi, ajeng, jaba, tengah). Setara komplemen 'atas/bawah/samping' pada PP. Diusulkan Raditya; Visvani menandai kata yang sama sebagai Noun.",
+    "Noun_Wkt": "Nomina waktu (semeng, sanja, peteng, semengan) yang mengikuti adverbia waktu pada Ket, misalnya tuni semeng. Kata yang sama juga bisa berkelas Noun agar dapat muncul sebagai komplemen PP (uli semeng, di semeng).",
+    "Conj": "Konjungsi koordinatif di dalam NP (lan 'dan'). Tidak ada di daftar kelas kata bahan ajar, jadi didefinisikan sebagai kategori teknis untuk 'canang lan dupa'.",
+    "Dem": "Determiner deiktis yang berdiri di BELAKANG NP (ento, ene, puniki, punika). Kategori teknis, turunan Det pada spesifikasi. Dipisah dari artikel pranominal I/Ni/para supaya 'I' tidak bisa menempel di belakang nomina (mencegah 'Bapa I ka carik' atau 'I meme I bapa di peken' diterima)."
+  },
+  "symbol_mapping_from_members": {
+    "N": "Noun (notasi Adit)",
+    "Pron": "Pronoun (Raditya, Alia, Adit)",
+    "Dem": "Dipakai kembali sebagai kategori teknis (bukan digabung habis ke Det). Alia dan Visvani memang memisahkan Dem; Tryas menaruh ento/punika di Det.",
+    "Adv_Wkt": "Adv (kelas kata resmi); peran waktu dijelaskan di leksikon",
+    "ProperNoun": "PropNoun (label analisis Visvani)"
+  },
+  "ambiguity_notes": [
+    "NP majemuk (R15–R17) + PP → Prep NP dapat menelan nomina cadangan di akhir kalimat, sehingga 'I bapa di abian umahe' (emas negatif Alia) mungkin diterima sebagai P = di [abian umahe].",
+    "Ket → PP (R07) pada kalimat berpola S–P–Ket dengan dua PP (I Wayan di peken di Ubud; Yehe di paon di umah ento) adalah pembacaan yang diinginkan, tetapi pohon alternatif bisa muncul jika NP di dalam PP pertama memanjang (lewat R15).",
+    "PP → Prep Noun_Lok NP (R09) vs PP → Prep NP dengan Noun_Lok juga berlabel Noun: 'di samping jineng' punya dua derivasi (samping sebagai Noun_Lok atau sebagai Noun di dalam NP).",
+    "Ida adalah Pronoun, tetapi juga awalan nama 'Ida Peranda'. Tokenizer memakai cocokan terpanjang untuk frasa multi-kata.",
+    "Dua Dem berurutan (Yehe ento ene) masih bisa diterima karena R18 bisa diterapkan dua kali. Kalimat ini emas negatif Alia (N08)."
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "lhs": "K",
+      "rhs": [
+        "S",
+        "P"
+      ],
+      "keterangan": "Pola minimum S–P sesuai spesifikasi Kasus 5.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R02",
+      "lhs": "K",
+      "rhs": [
+        "S",
+        "P",
+        "Ket"
+      ],
+      "keterangan": "Pola perluasan S–P–Ket. Ket berada setelah P.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R03",
+      "lhs": "S",
+      "rhs": [
+        "NP"
+      ],
+      "keterangan": "Subjek diisi frasa nominal. Aturan Adit S → Pron dipetakan ke sini lewat NP → Pronoun.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R04",
+      "lhs": "P",
+      "rhs": [
+        "PP"
+      ],
+      "keterangan": "Predikat dikhususkan pada frasa preposisi (cakupan Kasus 5).",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R05",
+      "lhs": "P",
+      "rhs": [
+        "Adv_Asp",
+        "PP"
+      ],
+      "keterangan": "Predikat PP yang didahului adverbia aspek/negasi (suba, enu, tusing). Kategori teknis Adv_Asp.",
+      "sumber": [
+        "Raditya"
+      ]
+    },
+    {
+      "id": "R06",
+      "lhs": "Ket",
+      "rhs": [
+        "AdvP"
+      ],
+      "keterangan": "Keterangan waktu berupa frasa adverbial, terpisah dari P.",
+      "sumber": [
+        "Raditya",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R07",
+      "lhs": "Ket",
+      "rhs": [
+        "PP"
+      ],
+      "keterangan": "Keterangan berupa PP (tempat/arah/asal/waktu) yang hadir SETELAH P, sehingga PP sebagai Ket dibedakan dari PP sebagai P.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R08",
+      "lhs": "PP",
+      "rhs": [
+        "Prep",
+        "NP"
+      ],
+      "keterangan": "Frasa preposisi dasar: preposisi wajib diikuti komplemen NP (bahan ajar 2.6).",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R09",
+      "lhs": "PP",
+      "rhs": [
+        "Prep",
+        "Noun_Lok",
+        "NP"
+      ],
+      "keterangan": "PP dengan nomina lokatif (di duur meja, di samping jineng). Kategori teknis Noun_Lok.",
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R10",
+      "lhs": "NP",
+      "rhs": [
+        "Noun"
+      ],
+      "keterangan": "NP inti nomina tunggal, termasuk bentuk berenklitik (-e/-ne) yang dihitung satu token.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R11",
+      "lhs": "NP",
+      "rhs": [
+        "PropNoun"
+      ],
+      "keterangan": "NP dari nama diri atau nama tempat. Nama yang di Excel anggota masih berlabel Noun dipetakan ke PropNoun sesuai spesifikasi.",
+      "sumber": [
+        "Tryas",
+        "Raditya",
+        "Adit",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R12",
+      "lhs": "NP",
+      "rhs": [
+        "Pronoun"
+      ],
+      "keterangan": "NP dari pronomina. Nama simbol diseragamkan dari Pron (Raditya/Alia/Adit) menjadi Pronoun (spesifikasi).",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R13",
+      "lhs": "NP",
+      "rhs": [
+        "Det",
+        "NP"
+      ],
+      "keterangan": "NP dengan determiner di depan (I meme, para sisia, Ni Sari). Mengikuti sketsa bahan ajar NP → Det NP.",
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas"
+      ]
+    },
+    {
+      "id": "R14",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "Adj"
+      ],
+      "keterangan": "NP atributif: inti + adjektiva (baju barak, jukung cenik, tamiu agung, anak cerike).",
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R15",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "Noun"
+      ],
+      "keterangan": "NP majemuk/posesif/apositif (bale banjar, jero pura, rombongan siswa, punyan nyuh). Bisa menimbulkan overgenerate pada sisa NP di akhir kalimat.",
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R16",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "PropNoun"
+      ],
+      "keterangan": "NP dengan atribut nama diri/tempat (jagat Sriwijaya, pakarangan Pan Polos).",
+      "sumber": [
+        "Tryas",
+        "Raditya"
+      ]
+    },
+    {
+      "id": "R17",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "Pronoun"
+      ],
+      "keterangan": "NP posesif dengan pronomina (sepatu tiang, adin tiang).",
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R18",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "Dem"
+      ],
+      "keterangan": "NP dengan determiner deiktis di belakang (buku puniki, pura ento, baju barak ento). Hanya Dem, bukan artikel I/Ni/para.",
+      "sumber": [
+        "Alia",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R19",
+      "lhs": "NP",
+      "rhs": [
+        "NumP"
+      ],
+      "keterangan": "NP yang diisi frasa numeralia (telung sok salak). NumP ada di notasi bahan ajar.",
+      "sumber": [
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R20",
+      "lhs": "NumP",
+      "rhs": [
+        "Num",
+        "NP"
+      ],
+      "keterangan": "Frasa numeralia: bilangan + NP (telung sok, telung sok salak lewat rekursi NP).",
+      "sumber": [
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R21",
+      "lhs": "AdvP",
+      "rhs": [
+        "Adv"
+      ],
+      "keterangan": "Frasa adverbial tunggal (jani, ibi, mangkin, semengan bila berkelas Adv).",
+      "sumber": [
+        "Raditya",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R22",
+      "lhs": "AdvP",
+      "rhs": [
+        "Adv",
+        "Noun_Wkt"
+      ],
+      "keterangan": "Keterangan waktu berpola adverbia + nomina waktu (tuni semeng, ibi sanja, ibi peteng). Kategori teknis Noun_Wkt.",
+      "sumber": [
+        "Raditya"
+      ]
+    },
+    {
+      "id": "R23",
+      "lhs": "AdvP",
+      "rhs": [
+        "Adv",
+        "Adv"
+      ],
+      "keterangan": "Keterangan waktu dua adverbia (buin mani).",
+      "sumber": [
+        "Visvani"
+      ]
+    },
+    {
+      "id": "R24",
+      "lhs": "NP",
+      "rhs": [
+        "NP",
+        "Conj",
+        "NP"
+      ],
+      "keterangan": "NP koordinatif dengan konjungsi lan (canang lan dupa). Conj adalah kategori teknis.",
+      "sumber": [
+        "Visvani"
+      ]
+    }
+  ],
+  "rejected_or_held_rules": [
+    {
+      "aturan": "K → S Ket P",
+      "sumber": [
+        "Raditya (dibahas, tidak dipakai)"
+      ],
+      "keputusan": "ditolak",
+      "alasan": "Di luar cakupan pola wajib S–P dan S–P–Ket. Kalimat seperti 'I Meme tuni di peken' / 'I meme jani di peken' masuk negatif N4."
+    },
+    {
+      "aturan": "K → Ket S P",
+      "sumber": [
+        "Raditya N14, Alia N14, Tryas"
+      ],
+      "keputusan": "ditolak",
+      "alasan": "Pola Ket–S–P di luar spesifikasi Kasus 5."
+    },
+    {
+      "aturan": "K → P S (inversi)",
+      "sumber": [
+        "Alia N13, Tryas N13"
+      ],
+      "keputusan": "ditolak",
+      "alasan": "Spesifikasi Kasus 5 tidak meminta inversi (berbeda dari kasus VP_Intr)."
+    },
+    {
+      "aturan": "K → S P Ket Ket",
+      "sumber": [
+        "Alia N15"
+      ],
+      "keputusan": "ditolak",
+      "alasan": "Dua Ket berurutan ('ka pasar di semeng uli umahe') di luar pola perluasan yang disepakati."
+    },
+    {
+      "aturan": "S → Pron",
+      "sumber": [
+        "Adit"
+      ],
+      "keputusan": "dipetakan",
+      "alasan": "Diganti S → NP dan NP → Pronoun agar notasi fungsi vs frasa konsisten dengan bahan ajar."
+    },
+    {
+      "aturan": "NP → Det N PP  /  NP → NP PP",
+      "sumber": [
+        "Adit"
+      ],
+      "keputusan": "ditahan",
+      "alasan": "PP di dalam NP membuat batas PP-sebagai-P vs PP-sebagai-Ket kabur (mis. 'I Wayan di peken di Ubud' bisa terbaca S=[I Wayan di peken] P=[di Ubud]). Kalimat 'Ida sareng kulawarga ring griya mangkin' mungkin gagal tanpa aturan ini — keputusan kelompok diperlukan."
+    },
+    {
+      "aturan": "NP → Noun NP (setara kiri/kanan dengan R15)",
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "keputusan": "diambil sebagai R15 (NP → NP Noun), dengan catatan ambiguitas",
+      "alasan": "Diperlukan untuk nomina majemuk, tetapi bisa menerima sisa nomina di akhir kalimat (mis. 'I bapa di abian umahe')."
+    },
+    {
+      "aturan": "Dem (Alia/Visvani) vs Det (spesifikasi / Tryas)",
+      "sumber": [
+        "Alia",
+        "Visvani"
+      ],
+      "keputusan": "diambil sebagai kategori teknis",
+      "alasan": "Awalnya sempat digabung ke Det, tetapi itu membuat artikel I bisa menempel di belakang nomina ('Bapa I ka carik', 'I meme I bapa di peken'). Dem dipulihkan sebagai kategori teknis untuk ento/ene/puniki/punika, dengan aturan R18 NP → NP Dem. Artikel I/Ni/para tetap Det pranominal."
+    }
+  ]
+}
