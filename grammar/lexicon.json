@@ -1,0 +1,5278 @@
+{
+  "meta": {
+    "kasus": "Kasus 5 — Validasi PP (Bahasa Bali)",
+    "kelompok": "Kelompok 4",
+    "start_symbol_note": "Kelas kata mengikuti spesifikasi: Noun, Verb, Adj, Adv, Pronoun, Det, Prep, Num, PropNoun, plus kategori teknis Adv_Asp, Noun_Lok, Noun_Wkt, Conj (AdvP/NumP adalah nonterminal frasa, bukan token).",
+    "normalisasi": "Lookup tidak peka huruf besar/kecil. Tanda baca di ujung token dilepas. Tanda * di awal kalimat (anotasi Adit) dilepas, bukan dijadikan token. Frasa multi-kata dicocokkan dengan longest match.",
+    "jumlah_entri": 222,
+    "jumlah_bentuk_unik": 207
+  },
+  "entries": [
+    {
+      "id": "L001",
+      "word": "di",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Preposisi lokatif/arah/asal.",
+      "multiword": false
+    },
+    {
+      "id": "L002",
+      "word": "ring",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Preposisi lokatif/arah/asal.",
+      "multiword": false
+    },
+    {
+      "id": "L003",
+      "word": "ka",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Preposisi lokatif/arah/asal.",
+      "multiword": false
+    },
+    {
+      "id": "L004",
+      "word": "uli",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas"
+      ],
+      "catatan": "Preposisi lokatif/arah/asal.",
+      "multiword": false
+    },
+    {
+      "id": "L005",
+      "word": "saking",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Preposisi lokatif/arah/asal.",
+      "multiword": false
+    },
+    {
+      "id": "L006",
+      "word": "sareng",
+      "classes": [
+        "Prep"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Preposisi komitatif 'bersama/dengan'.",
+      "multiword": false
+    },
+    {
+      "id": "L007",
+      "word": "I",
+      "classes": [
+        "Det"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Artikel/penanda persona (biasanya nama laki-laki atau sapaan). Bentuk 'I' dan 'i' dianggap sama saat lookup. Variasi penulisan artikel 'I'; di leksikon Tryas keduanya dicantumkan. Juga bagian frasa 'i tuni' (lihat multiword).",
+      "multiword": false
+    },
+    {
+      "id": "L008",
+      "word": "Ni",
+      "classes": [
+        "Det"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Artikel/penanda persona perempuan.",
+      "multiword": false
+    },
+    {
+      "id": "L009",
+      "word": "para",
+      "classes": [
+        "Det"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Determiner kolektif.",
+      "multiword": false
+    },
+    {
+      "id": "L010",
+      "word": "puniki",
+      "classes": [
+        "Dem"
+      ],
+      "sumber": [
+        "Adit",
+        "Tryas"
+      ],
+      "catatan": "Determiner deiktis (itu/ini) di belakang nomina. Kategori teknis Dem, bukan artikel pranominal.",
+      "multiword": false
+    },
+    {
+      "id": "L011",
+      "word": "punika",
+      "classes": [
+        "Dem"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Determiner deiktis (itu/ini) di belakang nomina. Kategori teknis Dem, bukan artikel pranominal.",
+      "multiword": false
+    },
+    {
+      "id": "L012",
+      "word": "ento",
+      "classes": [
+        "Dem"
+      ],
+      "sumber": [
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Determiner deiktis (itu/ini) di belakang nomina. Kategori teknis Dem, bukan artikel pranominal.",
+      "multiword": false
+    },
+    {
+      "id": "L013",
+      "word": "ene",
+      "classes": [
+        "Dem"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Determiner deiktis (itu/ini) di belakang nomina. Kategori teknis Dem, bukan artikel pranominal.",
+      "multiword": false
+    },
+    {
+      "id": "L014",
+      "word": "ia",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L015",
+      "word": "ida",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L016",
+      "word": "tiang",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L017",
+      "word": "titiang",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L018",
+      "word": "dane",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L019",
+      "word": "iraga",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L020",
+      "word": "Ratu",
+      "classes": [
+        "Pronoun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Pronomina persona; diseragamkan dari label Pron.",
+      "multiword": false
+    },
+    {
+      "id": "L021",
+      "word": "bapa",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L022",
+      "word": "meme",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L023",
+      "word": "memene",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L024",
+      "word": "dadong",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L025",
+      "word": "pekak",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L026",
+      "word": "kaka",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L027",
+      "word": "adin",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L028",
+      "word": "mbok",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L029",
+      "word": "anak",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L030",
+      "word": "guru",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L031",
+      "word": "guru-gurune",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L032",
+      "word": "cicinge",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L033",
+      "word": "buku",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia",
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L034",
+      "word": "bukune",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L035",
+      "word": "umah",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L036",
+      "word": "umahe",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L037",
+      "word": "umahne",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L038",
+      "word": "peken",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L039",
+      "word": "pasar",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L040",
+      "word": "paon",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L041",
+      "word": "abian",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L042",
+      "word": "carik",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L043",
+      "word": "sekolah",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L044",
+      "word": "bale",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L045",
+      "word": "banjar",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L046",
+      "word": "banjare",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L047",
+      "word": "meja",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia",
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L048",
+      "word": "mejane",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L049",
+      "word": "punyan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L050",
+      "word": "nyuh",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L051",
+      "word": "kayune",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L052",
+      "word": "pura",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia",
+        "Adit",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L053",
+      "word": "tamiu",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L054",
+      "word": "tamu",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L055",
+      "word": "gria",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L056",
+      "word": "griya",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L057",
+      "word": "sisia",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L058",
+      "word": "surat",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L059",
+      "word": "kulawarga",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L060",
+      "word": "kantor",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L061",
+      "word": "perpustakaan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L062",
+      "word": "cerik-cerike",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L063",
+      "word": "yeh",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L064",
+      "word": "yehe",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L065",
+      "word": "kopine",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L066",
+      "word": "sambale",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L067",
+      "word": "segara",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L068",
+      "word": "kota",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L069",
+      "word": "bukit",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L070",
+      "word": "desa",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L071",
+      "word": "kamar",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L072",
+      "word": "sumur",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L073",
+      "word": "bendegane",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L074",
+      "word": "pasih",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L075",
+      "word": "bangsale",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L076",
+      "word": "kedis",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L077",
+      "word": "cangake",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L078",
+      "word": "pakarangan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L079",
+      "word": "margane",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L080",
+      "word": "jagat",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L081",
+      "word": "jukung",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L082",
+      "word": "jero",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L083",
+      "word": "mangku",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L084",
+      "word": "krama",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L085",
+      "word": "sepatu",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L086",
+      "word": "baju",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L087",
+      "word": "kasur",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L088",
+      "word": "jineng",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L089",
+      "word": "tukad",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L090",
+      "word": "kandang",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L091",
+      "word": "museum",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L092",
+      "word": "pedagang",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L093",
+      "word": "penari",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L094",
+      "word": "pemedek",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L095",
+      "word": "rombongan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L096",
+      "word": "siswa",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L097",
+      "word": "siap",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L098",
+      "word": "sok",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L099",
+      "word": "salak",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L100",
+      "word": "canang",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L101",
+      "word": "dupa",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L102",
+      "word": "dulang",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L103",
+      "word": "lemari",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L104",
+      "word": "udeng",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L105",
+      "word": "luh",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L106",
+      "word": "mangga",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L107",
+      "word": "nelayan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L108",
+      "word": "bokor",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L109",
+      "word": "sampan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L110",
+      "word": "kembang",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L111",
+      "word": "koran",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L112",
+      "word": "dokter",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L113",
+      "word": "bu",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L114",
+      "word": "jukut",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L115",
+      "word": "basa",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L116",
+      "word": "dauh",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nomina; bentuk -e/-ne dihitung satu token.",
+      "multiword": false
+    },
+    {
+      "id": "L117",
+      "word": "semeng",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia"
+      ],
+      "catatan": "Nomina waktu; bisa menjadi komplemen PP (uli/di semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L118",
+      "word": "semeng",
+      "classes": [
+        "Noun_Wkt"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina waktu sebagai pelengkap adverbia pada AdvP (tuni semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L119",
+      "word": "sanja",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Alia"
+      ],
+      "catatan": "Nomina waktu; bisa menjadi komplemen PP (uli/di semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L120",
+      "word": "sanja",
+      "classes": [
+        "Noun_Wkt"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina waktu sebagai pelengkap adverbia pada AdvP (tuni semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L121",
+      "word": "peteng",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nomina waktu; bisa menjadi komplemen PP (uli/di semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L122",
+      "word": "peteng",
+      "classes": [
+        "Noun_Wkt"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nomina waktu sebagai pelengkap adverbia pada AdvP (tuni semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L123",
+      "word": "semengan",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina waktu; bisa menjadi komplemen PP (uli/di semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L124",
+      "word": "semengan",
+      "classes": [
+        "Noun_Wkt"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina waktu sebagai pelengkap adverbia pada AdvP (tuni semeng).",
+      "multiword": false
+    },
+    {
+      "id": "L125",
+      "word": "semengan",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Dipakai Visvani sebagai Ket adverbial tunggal ('di peken semengan').",
+      "multiword": false
+    },
+    {
+      "id": "L126",
+      "word": "peteng",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Dipakai Visvani sebagai Ket adverbial ('di kandang peteng').",
+      "multiword": false
+    },
+    {
+      "id": "L127",
+      "word": "duur",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L128",
+      "word": "duur",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L129",
+      "word": "beten",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L130",
+      "word": "beten",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L131",
+      "word": "tengah",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L132",
+      "word": "tengah",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L133",
+      "word": "samping",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L134",
+      "word": "samping",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L135",
+      "word": "sisin",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L136",
+      "word": "sisin",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L137",
+      "word": "sisi",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L138",
+      "word": "sisi",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L139",
+      "word": "ajeng",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L140",
+      "word": "ajeng",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L141",
+      "word": "jaba",
+      "classes": [
+        "Noun_Lok"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Nomina lokatif pada PP → Prep Noun_Lok NP.",
+      "multiword": false
+    },
+    {
+      "id": "L142",
+      "word": "jaba",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Juga berkelas Noun agar dapat menjadi inti/atribut NP (jaba tengah pura, ring jaba).",
+      "multiword": false
+    },
+    {
+      "id": "L143",
+      "word": "Made",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L144",
+      "word": "Komang",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L145",
+      "word": "Putu",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Visvani"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L146",
+      "word": "Wayan",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L147",
+      "word": "Luh",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L148",
+      "word": "Sari",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L149",
+      "word": "Pucung",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L150",
+      "word": "Peranda",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L151",
+      "word": "Pan",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L152",
+      "word": "Polos",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L153",
+      "word": "Gianyar",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L154",
+      "word": "Karangasem",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L155",
+      "word": "Singaraja",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L156",
+      "word": "Denpasar",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L157",
+      "word": "Ubud",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L158",
+      "word": "Badung",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L159",
+      "word": "Belanda",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L160",
+      "word": "Sriwijaya",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L161",
+      "word": "Lombok",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L162",
+      "word": "Bali",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Nama diri atau nama tempat; dipetakan ke PropNoun sesuai spesifikasi.",
+      "multiword": false
+    },
+    {
+      "id": "L163",
+      "word": "Ida Peranda",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Frasa nama multi-kata; dicocokkan tokenizer dengan cocokan terpanjang.",
+      "multiword": true
+    },
+    {
+      "id": "L164",
+      "word": "Ni Sari",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Frasa nama multi-kata; dicocokkan tokenizer dengan cocokan terpanjang.",
+      "multiword": true
+    },
+    {
+      "id": "L165",
+      "word": "I Pucung",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Frasa nama multi-kata; dicocokkan tokenizer dengan cocokan terpanjang.",
+      "multiword": true
+    },
+    {
+      "id": "L166",
+      "word": "Pan Polos",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Frasa nama multi-kata; dicocokkan tokenizer dengan cocokan terpanjang.",
+      "multiword": true
+    },
+    {
+      "id": "L167",
+      "word": "cerike",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L168",
+      "word": "cerik",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L169",
+      "word": "agung",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L170",
+      "word": "cenik",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L171",
+      "word": "barak",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L172",
+      "word": "putih",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L173",
+      "word": "anyar",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L174",
+      "word": "gede",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Alia",
+        "Raditya"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L175",
+      "word": "jegeg",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L176",
+      "word": "dingin",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L177",
+      "word": "wareg",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Tryas",
+        "Alia"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L178",
+      "word": "ririh",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L179",
+      "word": "lanying",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L180",
+      "word": "demen",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Adjektiva; dipakai sebagai pewatas NP, bukan predikat (Kasus 5 bukan AdjP).",
+      "multiword": false
+    },
+    {
+      "id": "L181",
+      "word": "jani",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L182",
+      "word": "mangkin",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L183",
+      "word": "tuni",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L184",
+      "word": "ibi",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L185",
+      "word": "benjang",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Raditya",
+        "Adit"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L186",
+      "word": "dibi",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L187",
+      "word": "i tuni",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Frasa adverbia multi-kata; cocokan terpanjang.",
+      "multiword": true
+    },
+    {
+      "id": "L188",
+      "word": "buin",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L189",
+      "word": "mani",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L190",
+      "word": "gati",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L191",
+      "word": "ditu",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L192",
+      "word": "dini",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L193",
+      "word": "biasane",
+      "classes": [
+        "Adv"
+      ],
+      "sumber": [
+        "Tryas",
+        "Alia"
+      ],
+      "catatan": "Adverbia (umumnya waktu atau intensitas).",
+      "multiword": false
+    },
+    {
+      "id": "L194",
+      "word": "suba",
+      "classes": [
+        "Adv_Asp"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas",
+        "Visvani"
+      ],
+      "catatan": "Adverbia aspek/negasi sebelum PP predikat.",
+      "multiword": false
+    },
+    {
+      "id": "L195",
+      "word": "enu",
+      "classes": [
+        "Adv_Asp"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Adverbia aspek/negasi sebelum PP predikat.",
+      "multiword": false
+    },
+    {
+      "id": "L196",
+      "word": "tusing",
+      "classes": [
+        "Adv_Asp"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Adverbia aspek/negasi sebelum PP predikat.",
+      "multiword": false
+    },
+    {
+      "id": "L197",
+      "word": "telung",
+      "classes": [
+        "Num"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Numeralia (tiga).",
+      "multiword": false
+    },
+    {
+      "id": "L198",
+      "word": "lan",
+      "classes": [
+        "Conj"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Konjungsi koordinatif 'dan'.",
+      "multiword": false
+    },
+    {
+      "id": "L200",
+      "word": "pegawe",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Tryas"
+      ],
+      "catatan": "Nomina 'pegawai'; muncul di kalimat N3 berpredikat NP, di luar cakupan PP.",
+      "multiword": false
+    },
+    {
+      "id": "L201",
+      "word": "masatua",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Raditya",
+        "Tryas"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L202",
+      "word": "nyampat",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L203",
+      "word": "memula",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Alia",
+        "Tryas"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L204",
+      "word": "mamasak",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Alia"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L205",
+      "word": "malajah",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L206",
+      "word": "melajah",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L207",
+      "word": "mablanja",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L208",
+      "word": "magending",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit",
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L209",
+      "word": "ngicenin",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L210",
+      "word": "ngaba",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L211",
+      "word": "rauh",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L212",
+      "word": "majaitan",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L213",
+      "word": "sirep",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L214",
+      "word": "maca",
+      "classes": [
+        "Verb"
+      ],
+      "sumber": [
+        "Visvani"
+      ],
+      "catatan": "Verba pada dataset negatif (N3). Tidak ada produksi P → VP, jadi kalimat tetap ditolak.",
+      "multiword": false
+    },
+    {
+      "id": "L215",
+      "word": "sampun",
+      "classes": [
+        "Adv_Asp"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Muncul pada dataset negatif di luar predikat PP.",
+      "multiword": false
+    },
+    {
+      "id": "L216",
+      "word": "ica",
+      "classes": [
+        "Adj"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Muncul pada dataset negatif di luar predikat PP.",
+      "multiword": false
+    },
+    {
+      "id": "L217",
+      "word": "jagung",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Alia",
+        "Tryas"
+      ],
+      "catatan": "Muncul sebagai objek pada kalimat negatif VP_Trans.",
+      "multiword": false
+    },
+    {
+      "id": "L218",
+      "word": "pawarah",
+      "classes": [
+        "Noun"
+      ],
+      "sumber": [
+        "Adit"
+      ],
+      "catatan": "Muncul sebagai objek pada kalimat negatif Adit.",
+      "multiword": false
+    },
+    {
+      "id": "L219",
+      "word": "I Putu",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri berartikel; frasa multi-kata supaya 'Mbok I Putu' tercakup lewat NP → NP PropNoun, tanpa mengembalikan 'I' sebagai Det pascanominal.",
+      "multiword": true
+    },
+    {
+      "id": "L220",
+      "word": "I Made",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri berartikel (multi-kata). Bentuk det+nama 'I'+'Made' tetap ada di leksikon.",
+      "multiword": true
+    },
+    {
+      "id": "L221",
+      "word": "I Wayan",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri berartikel (multi-kata).",
+      "multiword": true
+    },
+    {
+      "id": "L222",
+      "word": "I Komang",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri berartikel (multi-kata).",
+      "multiword": true
+    },
+    {
+      "id": "L223",
+      "word": "Ni Luh",
+      "classes": [
+        "PropNoun"
+      ],
+      "sumber": [
+        "Raditya"
+      ],
+      "catatan": "Nama diri berartikel (multi-kata).",
+      "multiword": true
+    }
+  ],
+  "lookup": {
+    "di": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L001"
+      ],
+      "forms": [
+        "di"
+      ]
+    },
+    "ring": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L002"
+      ],
+      "forms": [
+        "ring"
+      ]
+    },
+    "ka": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L003"
+      ],
+      "forms": [
+        "ka"
+      ]
+    },
+    "uli": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L004"
+      ],
+      "forms": [
+        "uli"
+      ]
+    },
+    "saking": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L005"
+      ],
+      "forms": [
+        "saking"
+      ]
+    },
+    "sareng": {
+      "classes": [
+        "Prep"
+      ],
+      "ids": [
+        "L006"
+      ],
+      "forms": [
+        "sareng"
+      ]
+    },
+    "i": {
+      "classes": [
+        "Det"
+      ],
+      "ids": [
+        "L007"
+      ],
+      "forms": [
+        "I"
+      ]
+    },
+    "ni": {
+      "classes": [
+        "Det"
+      ],
+      "ids": [
+        "L008"
+      ],
+      "forms": [
+        "Ni"
+      ]
+    },
+    "para": {
+      "classes": [
+        "Det"
+      ],
+      "ids": [
+        "L009"
+      ],
+      "forms": [
+        "para"
+      ]
+    },
+    "puniki": {
+      "classes": [
+        "Dem"
+      ],
+      "ids": [
+        "L010"
+      ],
+      "forms": [
+        "puniki"
+      ]
+    },
+    "punika": {
+      "classes": [
+        "Dem"
+      ],
+      "ids": [
+        "L011"
+      ],
+      "forms": [
+        "punika"
+      ]
+    },
+    "ento": {
+      "classes": [
+        "Dem"
+      ],
+      "ids": [
+        "L012"
+      ],
+      "forms": [
+        "ento"
+      ]
+    },
+    "ene": {
+      "classes": [
+        "Dem"
+      ],
+      "ids": [
+        "L013"
+      ],
+      "forms": [
+        "ene"
+      ]
+    },
+    "ia": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L014"
+      ],
+      "forms": [
+        "ia"
+      ]
+    },
+    "ida": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L015"
+      ],
+      "forms": [
+        "ida"
+      ]
+    },
+    "tiang": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L016"
+      ],
+      "forms": [
+        "tiang"
+      ]
+    },
+    "titiang": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L017"
+      ],
+      "forms": [
+        "titiang"
+      ]
+    },
+    "dane": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L018"
+      ],
+      "forms": [
+        "dane"
+      ]
+    },
+    "iraga": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L019"
+      ],
+      "forms": [
+        "iraga"
+      ]
+    },
+    "ratu": {
+      "classes": [
+        "Pronoun"
+      ],
+      "ids": [
+        "L020"
+      ],
+      "forms": [
+        "Ratu"
+      ]
+    },
+    "bapa": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L021"
+      ],
+      "forms": [
+        "bapa"
+      ]
+    },
+    "meme": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L022"
+      ],
+      "forms": [
+        "meme"
+      ]
+    },
+    "memene": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L023"
+      ],
+      "forms": [
+        "memene"
+      ]
+    },
+    "dadong": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L024"
+      ],
+      "forms": [
+        "dadong"
+      ]
+    },
+    "pekak": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L025"
+      ],
+      "forms": [
+        "pekak"
+      ]
+    },
+    "kaka": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L026"
+      ],
+      "forms": [
+        "kaka"
+      ]
+    },
+    "adin": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L027"
+      ],
+      "forms": [
+        "adin"
+      ]
+    },
+    "mbok": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L028"
+      ],
+      "forms": [
+        "mbok"
+      ]
+    },
+    "anak": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L029"
+      ],
+      "forms": [
+        "anak"
+      ]
+    },
+    "guru": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L030"
+      ],
+      "forms": [
+        "guru"
+      ]
+    },
+    "guru-gurune": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L031"
+      ],
+      "forms": [
+        "guru-gurune"
+      ]
+    },
+    "cicinge": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L032"
+      ],
+      "forms": [
+        "cicinge"
+      ]
+    },
+    "buku": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L033"
+      ],
+      "forms": [
+        "buku"
+      ]
+    },
+    "bukune": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L034"
+      ],
+      "forms": [
+        "bukune"
+      ]
+    },
+    "umah": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L035"
+      ],
+      "forms": [
+        "umah"
+      ]
+    },
+    "umahe": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L036"
+      ],
+      "forms": [
+        "umahe"
+      ]
+    },
+    "umahne": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L037"
+      ],
+      "forms": [
+        "umahne"
+      ]
+    },
+    "peken": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L038"
+      ],
+      "forms": [
+        "peken"
+      ]
+    },
+    "pasar": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L039"
+      ],
+      "forms": [
+        "pasar"
+      ]
+    },
+    "paon": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L040"
+      ],
+      "forms": [
+        "paon"
+      ]
+    },
+    "abian": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L041"
+      ],
+      "forms": [
+        "abian"
+      ]
+    },
+    "carik": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L042"
+      ],
+      "forms": [
+        "carik"
+      ]
+    },
+    "sekolah": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L043"
+      ],
+      "forms": [
+        "sekolah"
+      ]
+    },
+    "bale": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L044"
+      ],
+      "forms": [
+        "bale"
+      ]
+    },
+    "banjar": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L045"
+      ],
+      "forms": [
+        "banjar"
+      ]
+    },
+    "banjare": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L046"
+      ],
+      "forms": [
+        "banjare"
+      ]
+    },
+    "meja": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L047"
+      ],
+      "forms": [
+        "meja"
+      ]
+    },
+    "mejane": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L048"
+      ],
+      "forms": [
+        "mejane"
+      ]
+    },
+    "punyan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L049"
+      ],
+      "forms": [
+        "punyan"
+      ]
+    },
+    "nyuh": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L050"
+      ],
+      "forms": [
+        "nyuh"
+      ]
+    },
+    "kayune": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L051"
+      ],
+      "forms": [
+        "kayune"
+      ]
+    },
+    "pura": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L052"
+      ],
+      "forms": [
+        "pura"
+      ]
+    },
+    "tamiu": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L053"
+      ],
+      "forms": [
+        "tamiu"
+      ]
+    },
+    "tamu": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L054"
+      ],
+      "forms": [
+        "tamu"
+      ]
+    },
+    "gria": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L055"
+      ],
+      "forms": [
+        "gria"
+      ]
+    },
+    "griya": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L056"
+      ],
+      "forms": [
+        "griya"
+      ]
+    },
+    "sisia": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L057"
+      ],
+      "forms": [
+        "sisia"
+      ]
+    },
+    "surat": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L058"
+      ],
+      "forms": [
+        "surat"
+      ]
+    },
+    "kulawarga": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L059"
+      ],
+      "forms": [
+        "kulawarga"
+      ]
+    },
+    "kantor": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L060"
+      ],
+      "forms": [
+        "kantor"
+      ]
+    },
+    "perpustakaan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L061"
+      ],
+      "forms": [
+        "perpustakaan"
+      ]
+    },
+    "cerik-cerike": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L062"
+      ],
+      "forms": [
+        "cerik-cerike"
+      ]
+    },
+    "yeh": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L063"
+      ],
+      "forms": [
+        "yeh"
+      ]
+    },
+    "yehe": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L064"
+      ],
+      "forms": [
+        "yehe"
+      ]
+    },
+    "kopine": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L065"
+      ],
+      "forms": [
+        "kopine"
+      ]
+    },
+    "sambale": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L066"
+      ],
+      "forms": [
+        "sambale"
+      ]
+    },
+    "segara": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L067"
+      ],
+      "forms": [
+        "segara"
+      ]
+    },
+    "kota": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L068"
+      ],
+      "forms": [
+        "kota"
+      ]
+    },
+    "bukit": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L069"
+      ],
+      "forms": [
+        "bukit"
+      ]
+    },
+    "desa": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L070"
+      ],
+      "forms": [
+        "desa"
+      ]
+    },
+    "kamar": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L071"
+      ],
+      "forms": [
+        "kamar"
+      ]
+    },
+    "sumur": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L072"
+      ],
+      "forms": [
+        "sumur"
+      ]
+    },
+    "bendegane": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L073"
+      ],
+      "forms": [
+        "bendegane"
+      ]
+    },
+    "pasih": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L074"
+      ],
+      "forms": [
+        "pasih"
+      ]
+    },
+    "bangsale": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L075"
+      ],
+      "forms": [
+        "bangsale"
+      ]
+    },
+    "kedis": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L076"
+      ],
+      "forms": [
+        "kedis"
+      ]
+    },
+    "cangake": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L077"
+      ],
+      "forms": [
+        "cangake"
+      ]
+    },
+    "pakarangan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L078"
+      ],
+      "forms": [
+        "pakarangan"
+      ]
+    },
+    "margane": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L079"
+      ],
+      "forms": [
+        "margane"
+      ]
+    },
+    "jagat": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L080"
+      ],
+      "forms": [
+        "jagat"
+      ]
+    },
+    "jukung": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L081"
+      ],
+      "forms": [
+        "jukung"
+      ]
+    },
+    "jero": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L082"
+      ],
+      "forms": [
+        "jero"
+      ]
+    },
+    "mangku": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L083"
+      ],
+      "forms": [
+        "mangku"
+      ]
+    },
+    "krama": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L084"
+      ],
+      "forms": [
+        "krama"
+      ]
+    },
+    "sepatu": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L085"
+      ],
+      "forms": [
+        "sepatu"
+      ]
+    },
+    "baju": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L086"
+      ],
+      "forms": [
+        "baju"
+      ]
+    },
+    "kasur": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L087"
+      ],
+      "forms": [
+        "kasur"
+      ]
+    },
+    "jineng": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L088"
+      ],
+      "forms": [
+        "jineng"
+      ]
+    },
+    "tukad": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L089"
+      ],
+      "forms": [
+        "tukad"
+      ]
+    },
+    "kandang": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L090"
+      ],
+      "forms": [
+        "kandang"
+      ]
+    },
+    "museum": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L091"
+      ],
+      "forms": [
+        "museum"
+      ]
+    },
+    "pedagang": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L092"
+      ],
+      "forms": [
+        "pedagang"
+      ]
+    },
+    "penari": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L093"
+      ],
+      "forms": [
+        "penari"
+      ]
+    },
+    "pemedek": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L094"
+      ],
+      "forms": [
+        "pemedek"
+      ]
+    },
+    "rombongan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L095"
+      ],
+      "forms": [
+        "rombongan"
+      ]
+    },
+    "siswa": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L096"
+      ],
+      "forms": [
+        "siswa"
+      ]
+    },
+    "siap": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L097"
+      ],
+      "forms": [
+        "siap"
+      ]
+    },
+    "sok": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L098"
+      ],
+      "forms": [
+        "sok"
+      ]
+    },
+    "salak": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L099"
+      ],
+      "forms": [
+        "salak"
+      ]
+    },
+    "canang": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L100"
+      ],
+      "forms": [
+        "canang"
+      ]
+    },
+    "dupa": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L101"
+      ],
+      "forms": [
+        "dupa"
+      ]
+    },
+    "dulang": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L102"
+      ],
+      "forms": [
+        "dulang"
+      ]
+    },
+    "lemari": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L103"
+      ],
+      "forms": [
+        "lemari"
+      ]
+    },
+    "udeng": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L104"
+      ],
+      "forms": [
+        "udeng"
+      ]
+    },
+    "luh": {
+      "classes": [
+        "Noun",
+        "PropNoun"
+      ],
+      "ids": [
+        "L105",
+        "L147"
+      ],
+      "forms": [
+        "luh",
+        "Luh"
+      ]
+    },
+    "mangga": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L106"
+      ],
+      "forms": [
+        "mangga"
+      ]
+    },
+    "nelayan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L107"
+      ],
+      "forms": [
+        "nelayan"
+      ]
+    },
+    "bokor": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L108"
+      ],
+      "forms": [
+        "bokor"
+      ]
+    },
+    "sampan": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L109"
+      ],
+      "forms": [
+        "sampan"
+      ]
+    },
+    "kembang": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L110"
+      ],
+      "forms": [
+        "kembang"
+      ]
+    },
+    "koran": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L111"
+      ],
+      "forms": [
+        "koran"
+      ]
+    },
+    "dokter": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L112"
+      ],
+      "forms": [
+        "dokter"
+      ]
+    },
+    "bu": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L113"
+      ],
+      "forms": [
+        "bu"
+      ]
+    },
+    "jukut": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L114"
+      ],
+      "forms": [
+        "jukut"
+      ]
+    },
+    "basa": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L115"
+      ],
+      "forms": [
+        "basa"
+      ]
+    },
+    "dauh": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L116"
+      ],
+      "forms": [
+        "dauh"
+      ]
+    },
+    "semeng": {
+      "classes": [
+        "Noun",
+        "Noun_Wkt"
+      ],
+      "ids": [
+        "L117",
+        "L118"
+      ],
+      "forms": [
+        "semeng"
+      ]
+    },
+    "sanja": {
+      "classes": [
+        "Noun",
+        "Noun_Wkt"
+      ],
+      "ids": [
+        "L119",
+        "L120"
+      ],
+      "forms": [
+        "sanja"
+      ]
+    },
+    "peteng": {
+      "classes": [
+        "Noun",
+        "Noun_Wkt",
+        "Adv"
+      ],
+      "ids": [
+        "L121",
+        "L122",
+        "L126"
+      ],
+      "forms": [
+        "peteng"
+      ]
+    },
+    "semengan": {
+      "classes": [
+        "Noun",
+        "Noun_Wkt",
+        "Adv"
+      ],
+      "ids": [
+        "L123",
+        "L124",
+        "L125"
+      ],
+      "forms": [
+        "semengan"
+      ]
+    },
+    "duur": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L127",
+        "L128"
+      ],
+      "forms": [
+        "duur"
+      ]
+    },
+    "beten": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L129",
+        "L130"
+      ],
+      "forms": [
+        "beten"
+      ]
+    },
+    "tengah": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L131",
+        "L132"
+      ],
+      "forms": [
+        "tengah"
+      ]
+    },
+    "samping": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L133",
+        "L134"
+      ],
+      "forms": [
+        "samping"
+      ]
+    },
+    "sisin": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L135",
+        "L136"
+      ],
+      "forms": [
+        "sisin"
+      ]
+    },
+    "sisi": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L137",
+        "L138"
+      ],
+      "forms": [
+        "sisi"
+      ]
+    },
+    "ajeng": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L139",
+        "L140"
+      ],
+      "forms": [
+        "ajeng"
+      ]
+    },
+    "jaba": {
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L141",
+        "L142"
+      ],
+      "forms": [
+        "jaba"
+      ]
+    },
+    "made": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L143"
+      ],
+      "forms": [
+        "Made"
+      ]
+    },
+    "komang": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L144"
+      ],
+      "forms": [
+        "Komang"
+      ]
+    },
+    "putu": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L145"
+      ],
+      "forms": [
+        "Putu"
+      ]
+    },
+    "wayan": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L146"
+      ],
+      "forms": [
+        "Wayan"
+      ]
+    },
+    "sari": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L148"
+      ],
+      "forms": [
+        "Sari"
+      ]
+    },
+    "pucung": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L149"
+      ],
+      "forms": [
+        "Pucung"
+      ]
+    },
+    "peranda": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L150"
+      ],
+      "forms": [
+        "Peranda"
+      ]
+    },
+    "pan": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L151"
+      ],
+      "forms": [
+        "Pan"
+      ]
+    },
+    "polos": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L152"
+      ],
+      "forms": [
+        "Polos"
+      ]
+    },
+    "gianyar": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L153"
+      ],
+      "forms": [
+        "Gianyar"
+      ]
+    },
+    "karangasem": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L154"
+      ],
+      "forms": [
+        "Karangasem"
+      ]
+    },
+    "singaraja": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L155"
+      ],
+      "forms": [
+        "Singaraja"
+      ]
+    },
+    "denpasar": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L156"
+      ],
+      "forms": [
+        "Denpasar"
+      ]
+    },
+    "ubud": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L157"
+      ],
+      "forms": [
+        "Ubud"
+      ]
+    },
+    "badung": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L158"
+      ],
+      "forms": [
+        "Badung"
+      ]
+    },
+    "belanda": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L159"
+      ],
+      "forms": [
+        "Belanda"
+      ]
+    },
+    "sriwijaya": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L160"
+      ],
+      "forms": [
+        "Sriwijaya"
+      ]
+    },
+    "lombok": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L161"
+      ],
+      "forms": [
+        "Lombok"
+      ]
+    },
+    "bali": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L162"
+      ],
+      "forms": [
+        "Bali"
+      ]
+    },
+    "ida peranda": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L163"
+      ],
+      "forms": [
+        "Ida Peranda"
+      ]
+    },
+    "ni sari": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L164"
+      ],
+      "forms": [
+        "Ni Sari"
+      ]
+    },
+    "i pucung": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L165"
+      ],
+      "forms": [
+        "I Pucung"
+      ]
+    },
+    "pan polos": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L166"
+      ],
+      "forms": [
+        "Pan Polos"
+      ]
+    },
+    "cerike": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L167"
+      ],
+      "forms": [
+        "cerike"
+      ]
+    },
+    "cerik": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L168"
+      ],
+      "forms": [
+        "cerik"
+      ]
+    },
+    "agung": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L169"
+      ],
+      "forms": [
+        "agung"
+      ]
+    },
+    "cenik": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L170"
+      ],
+      "forms": [
+        "cenik"
+      ]
+    },
+    "barak": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L171"
+      ],
+      "forms": [
+        "barak"
+      ]
+    },
+    "putih": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L172"
+      ],
+      "forms": [
+        "putih"
+      ]
+    },
+    "anyar": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L173"
+      ],
+      "forms": [
+        "anyar"
+      ]
+    },
+    "gede": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L174"
+      ],
+      "forms": [
+        "gede"
+      ]
+    },
+    "jegeg": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L175"
+      ],
+      "forms": [
+        "jegeg"
+      ]
+    },
+    "dingin": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L176"
+      ],
+      "forms": [
+        "dingin"
+      ]
+    },
+    "wareg": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L177"
+      ],
+      "forms": [
+        "wareg"
+      ]
+    },
+    "ririh": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L178"
+      ],
+      "forms": [
+        "ririh"
+      ]
+    },
+    "lanying": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L179"
+      ],
+      "forms": [
+        "lanying"
+      ]
+    },
+    "demen": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L180"
+      ],
+      "forms": [
+        "demen"
+      ]
+    },
+    "jani": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L181"
+      ],
+      "forms": [
+        "jani"
+      ]
+    },
+    "mangkin": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L182"
+      ],
+      "forms": [
+        "mangkin"
+      ]
+    },
+    "tuni": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L183"
+      ],
+      "forms": [
+        "tuni"
+      ]
+    },
+    "ibi": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L184"
+      ],
+      "forms": [
+        "ibi"
+      ]
+    },
+    "benjang": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L185"
+      ],
+      "forms": [
+        "benjang"
+      ]
+    },
+    "dibi": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L186"
+      ],
+      "forms": [
+        "dibi"
+      ]
+    },
+    "i tuni": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L187"
+      ],
+      "forms": [
+        "i tuni"
+      ]
+    },
+    "buin": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L188"
+      ],
+      "forms": [
+        "buin"
+      ]
+    },
+    "mani": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L189"
+      ],
+      "forms": [
+        "mani"
+      ]
+    },
+    "gati": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L190"
+      ],
+      "forms": [
+        "gati"
+      ]
+    },
+    "ditu": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L191"
+      ],
+      "forms": [
+        "ditu"
+      ]
+    },
+    "dini": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L192"
+      ],
+      "forms": [
+        "dini"
+      ]
+    },
+    "biasane": {
+      "classes": [
+        "Adv"
+      ],
+      "ids": [
+        "L193"
+      ],
+      "forms": [
+        "biasane"
+      ]
+    },
+    "suba": {
+      "classes": [
+        "Adv_Asp"
+      ],
+      "ids": [
+        "L194"
+      ],
+      "forms": [
+        "suba"
+      ]
+    },
+    "enu": {
+      "classes": [
+        "Adv_Asp"
+      ],
+      "ids": [
+        "L195"
+      ],
+      "forms": [
+        "enu"
+      ]
+    },
+    "tusing": {
+      "classes": [
+        "Adv_Asp"
+      ],
+      "ids": [
+        "L196"
+      ],
+      "forms": [
+        "tusing"
+      ]
+    },
+    "telung": {
+      "classes": [
+        "Num"
+      ],
+      "ids": [
+        "L197"
+      ],
+      "forms": [
+        "telung"
+      ]
+    },
+    "lan": {
+      "classes": [
+        "Conj"
+      ],
+      "ids": [
+        "L198"
+      ],
+      "forms": [
+        "lan"
+      ]
+    },
+    "pegawe": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L200"
+      ],
+      "forms": [
+        "pegawe"
+      ]
+    },
+    "masatua": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L201"
+      ],
+      "forms": [
+        "masatua"
+      ]
+    },
+    "nyampat": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L202"
+      ],
+      "forms": [
+        "nyampat"
+      ]
+    },
+    "memula": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L203"
+      ],
+      "forms": [
+        "memula"
+      ]
+    },
+    "mamasak": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L204"
+      ],
+      "forms": [
+        "mamasak"
+      ]
+    },
+    "malajah": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L205"
+      ],
+      "forms": [
+        "malajah"
+      ]
+    },
+    "melajah": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L206"
+      ],
+      "forms": [
+        "melajah"
+      ]
+    },
+    "mablanja": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L207"
+      ],
+      "forms": [
+        "mablanja"
+      ]
+    },
+    "magending": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L208"
+      ],
+      "forms": [
+        "magending"
+      ]
+    },
+    "ngicenin": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L209"
+      ],
+      "forms": [
+        "ngicenin"
+      ]
+    },
+    "ngaba": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L210"
+      ],
+      "forms": [
+        "ngaba"
+      ]
+    },
+    "rauh": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L211"
+      ],
+      "forms": [
+        "rauh"
+      ]
+    },
+    "majaitan": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L212"
+      ],
+      "forms": [
+        "majaitan"
+      ]
+    },
+    "sirep": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L213"
+      ],
+      "forms": [
+        "sirep"
+      ]
+    },
+    "maca": {
+      "classes": [
+        "Verb"
+      ],
+      "ids": [
+        "L214"
+      ],
+      "forms": [
+        "maca"
+      ]
+    },
+    "sampun": {
+      "classes": [
+        "Adv_Asp"
+      ],
+      "ids": [
+        "L215"
+      ],
+      "forms": [
+        "sampun"
+      ]
+    },
+    "ica": {
+      "classes": [
+        "Adj"
+      ],
+      "ids": [
+        "L216"
+      ],
+      "forms": [
+        "ica"
+      ]
+    },
+    "jagung": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L217"
+      ],
+      "forms": [
+        "jagung"
+      ]
+    },
+    "pawarah": {
+      "classes": [
+        "Noun"
+      ],
+      "ids": [
+        "L218"
+      ],
+      "forms": [
+        "pawarah"
+      ]
+    },
+    "i putu": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L219"
+      ],
+      "forms": [
+        "I Putu"
+      ]
+    },
+    "i made": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L220"
+      ],
+      "forms": [
+        "I Made"
+      ]
+    },
+    "i wayan": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L221"
+      ],
+      "forms": [
+        "I Wayan"
+      ]
+    },
+    "i komang": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L222"
+      ],
+      "forms": [
+        "I Komang"
+      ]
+    },
+    "ni luh": {
+      "classes": [
+        "PropNoun"
+      ],
+      "ids": [
+        "L223"
+      ],
+      "forms": [
+        "Ni Luh"
+      ]
+    }
+  },
+  "multiword": [
+    "Ida Peranda",
+    "Ni Sari",
+    "I Pucung",
+    "Pan Polos",
+    "i tuni",
+    "I Putu",
+    "I Made",
+    "I Wayan",
+    "I Komang",
+    "Ni Luh"
+  ],
+  "conflicts": [
+    {
+      "word": "ajeng",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L139",
+        "L140"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "beten",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L129",
+        "L130"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "duur",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L127",
+        "L128"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "jaba",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L141",
+        "L142"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "luh",
+      "classes": [
+        "Noun",
+        "PropNoun"
+      ],
+      "ids": [
+        "L105",
+        "L147"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "peteng",
+      "classes": [
+        "Noun",
+        "Noun_Wkt",
+        "Adv"
+      ],
+      "ids": [
+        "L121",
+        "L122",
+        "L126"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "samping",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L133",
+        "L134"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "sanja",
+      "classes": [
+        "Noun",
+        "Noun_Wkt"
+      ],
+      "ids": [
+        "L119",
+        "L120"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "semeng",
+      "classes": [
+        "Noun",
+        "Noun_Wkt"
+      ],
+      "ids": [
+        "L117",
+        "L118"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "semengan",
+      "classes": [
+        "Noun",
+        "Noun_Wkt",
+        "Adv"
+      ],
+      "ids": [
+        "L123",
+        "L124",
+        "L125"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "sisi",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L137",
+        "L138"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "sisin",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L135",
+        "L136"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    },
+    {
+      "word": "tengah",
+      "classes": [
+        "Noun_Lok",
+        "Noun"
+      ],
+      "ids": [
+        "L131",
+        "L132"
+      ],
+      "status": "bukan konflik merusak",
+      "penjelasan": "Satu kata diberi lebih dari satu kelas karena pemakaian di dataset/anggota berbeda. Parser membolehkan token itu mereduksi ke salah satu kelasnya."
+    }
+  ]
+}
