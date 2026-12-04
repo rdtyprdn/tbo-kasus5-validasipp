@@ -1,0 +1,12 @@
+# Dependensi eksternal untuk notebook Evaluasi_TBO_Final.ipynb
+# (program inti: grammar.py, cnf.py, cyk.py, patterns.py, tree.py, evaluate.py, main.py
+#  hanya memakai pustaka standar Python 3.10+; main.py memakai Tkinter bawaan Python).
+pandas>=2.2
+openpyxl>=3.1
+psutil>=5.9
+
+# Hanya untuk menjalankan notebook secara lokal (tidak perlu di Google Colab):
+jupyter>=1.0
+
+# Hanya untuk menjalankan uji unit: python -m pytest tests
+pytest>=8.0
